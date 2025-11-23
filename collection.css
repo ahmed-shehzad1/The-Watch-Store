@@ -1,0 +1,217 @@
+
+  body {
+    margin: 0;
+    font-family: 'Times New Roman', serif;
+    background: #000;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #f5d742;
+    border-radius: 10px;
+    border: 2px solid rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #e0c03f;
+}
+
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #f5d742 rgba(255,255,255,0.05);
+}
+
+  
+  /* HEADER BASE */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.5); /* semi-transparent glass effect */
+    backdrop-filter: blur(10px);     /* glass blur */
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+  }
+  
+  /* LOGO / BRAND */
+  header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  header h1:hover {
+    color: #f5d742; /* subtle golden hover for luxury feel */
+  }
+  
+  /* NAV LINKS */
+  nav {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    position: relative;
+    white-space: nowrap;
+    transition: 0.3s;
+  }
+  
+  nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background: #f5d742; /* gold underline */
+    transition: 0.3s;
+  }
+  
+  nav a:hover::after {
+    width: 100%;
+  }
+  
+  nav a:hover {
+    color: #f5d742; /* golden text hover */
+  }
+  
+  /* RESPONSIVE: shrink padding and font on smaller screens */
+  @media (max-width: 1024px) {
+    header {
+      padding: 15px 30px;
+    }
+    nav a {
+      font-size: 15px;
+      margin-left: 20px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    header {
+      padding: 15px 20px;
+    }
+    nav {
+      gap: 15px;
+    }
+    nav a {
+      font-size: 14px;
+    }
+  }
+  
+  /* Parallax sections */
+  .parallax {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+  
+  .parallax .content {
+    text-align: center;
+    max-width: 600px;
+    padding: 1rem 2rem;
+  }
+  
+  .parallax h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    text-shadow: 2px 2px 10px #000;
+    margin-bottom: 1rem;
+  }
+  
+  .parallax p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .parallax button {
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    border: 2px dashed #fff;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .parallax button:hover {
+    background: #fff;
+    color: #000;
+    transform: scale(1.1);
+  }
+  
+  /* Individual background images */
+  .section-1 { background-image: url('Assets/col_classique_complication.jpg'); }
+  .section-2 { background-image: url('Assets/MASERATI_FW23_WEBSITE_BANNER_ADV_HP_3500X2351px.jpg@2x.png'); }
+  .section-3 { background-image: url('Assets/col_classique_2.jpg'); }
+  .section-4 { background-image: url('Assets/col_marine.jpg'); }
+  .section-5 { background-image: url('Assets/col_heritage.jpg'); }
+  .section-6 { background-image: url('Assets/col_tradition.jpg'); }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .parallax h2 { font-size: 2rem; }
+    .parallax p { font-size: 1rem; }
+    header { padding: 1rem 1.5rem; }
+    .nav-links { gap: 1rem; }
+  }
+  
+  /* FOOTER */
+  footer {
+    background: #111;
+    padding: 60px 10%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    color: #ffffff;
+  }
+  
+  footer h4 {
+    margin-bottom: 15px;
+    font-size: 20px;
+  }
+  
+  footer a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    margin-bottom: 8px;
+    transition: 0.3s;
+  }
+  
+  footer a:hover {
+    opacity: 0.7;
+  }
+  

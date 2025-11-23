@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+  <title>LuxWatch – Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>LuxWatch</h1>
+    <nav>
+      <a href="Index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="collection.html">Collection</a>
+    </nav>
+  </header>
+
+  <!-- Login Overlay -->
+<div id="login-overlay">
+  <div class="login-card">
+    <video autoplay muted loop class="login-video">
+      <source src="Assets/about.mp4" type="video/mp4">
+    </video>
+    <div class="login-content">
+      <h2>Login</h2>
+      <input type="text" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button>Sign In</button>
+      <span id="close-login">&times;</span>
+    </div>
+  </div>
+</div>
+
+  <div class="hero">
+    <video class="hero-video active" src="Assets/video1.mp4" muted autoplay></video>
+    <video class="hero-video" src="Assets/video2.mp4" muted></video>
+    <video class="hero-video" src="Assets/video3.mp4" muted></video>
+  
+    <!-- Content -->
+    <div class="hero-content">
+      <h2 data-title="TAG HEUER AQUARACER PROFESSIONAL">TAG HEUER AQUARACER PROFESSIONAL</h2>
+      <p data-text="Forged for the depths, a diver’s watch for all conditions.">Forged for the depths, a diver’s watch for all conditions.</p>
+      <a href="collection.html"><button>Discover More</button></a>
+
+    </div>
+  
+    <!-- Toggle Buttons -->
+    <div class="hero-nav left">❮</div>
+    <div class="hero-nav right">❯</div>
+  </div>
+  
+  <section class="ladder-section">
+    <div class="ladder-item">
+      <div class="ladder-text">
+        <h3>Rolex</h3>
+        <p>Symbol of elegance and precision. Renowned for its durability and timeless design.</p>
+        <p>Founded in 1905, Rolex has consistently been the benchmark in luxury watchmaking.</p>
+        <div class="progress-bar"></div>
+      </div>
+      <div class="ladder-img"><img src="Assets/photo-1617317376997-8748e6862c01.jpeg" /></div>
+    </div>
+  
+    <div class="ladder-item">
+      <div class="ladder-text">
+        <h3>Omega</h3>
+        <p>Craftsmanship and iconic design. Known for precision and innovation in horology.</p>
+        <p>Omega watches have been part of historic milestones, including moon missions.</p>
+        <div class="progress-bar"></div>
+      </div>
+      <div class="ladder-img"><img src="Assets/photo-1612817159949-195b6eb9e31a.jpeg" /></div>
+    </div>
+  
+    <div class="ladder-item">
+      <div class="ladder-text">
+        <h3>Tag Heuer</h3>
+        <p>Luxury fused with sport engineering. Perfect for those who value both style and performance.</p>
+        <p>The brand has strong motorsport heritage, integrating precision timing into design.</p>
+        <div class="progress-bar"></div>
+      </div>
+      <div class="ladder-img"><img src="Assets/photo-1607850478432-a80d4ff5aa41.jpeg" /></div>
+    </div>
+  </section>
+
+  <section class="new-arrivals">
+    <h2>New Arrivals</h2>
+    <div class="carousel">
+      <div class="carousel-track">
+        <div class="carousel-item"><img src="Assets/01carouselHP_novelties_1000x1321_fev24_RO_26735SG-OO-1320SG-01_SDT_d02.jpg.transform.apcarouselv.jpg" alt="Watch 1"></div>
+        <div class="carousel-item"><img src="Assets/02carouselHP_novelties_1000x1321_fev24_CODE_26393NR-OO-A002KB-02_SDT_d02.jpg.transform.apcarouselv.jpg" alt="Watch 2"></div>
+        <div class="carousel-item"><img src="Assets/03carouselHP_novelties_1000x1321_fev24_RO_26660BC-ZZ-1356BC-01_SDT_d02.jpg.transform.apcarouselv.jpg" alt="Watch 3"></div>
+        <div class="carousel-item"><img src="Assets/05carouselHP_novelties_1000x1321_fev24_ROC_26630OR-GG-D626CR-01_SDT_b05.jpg.transform.apcarouselv.jpg" alt="Watch 4"></div>
+      </div>
+      <button class="carousel-btn left">❮</button>
+      <button class="carousel-btn right">❯</button>
+    </div>
+  </section>
+  
+  
+  <footer>
+    <div>
+      <h4>LuxWatch</h4>
+      <p>Your gateway to premium watches.</p>
+    </div>
+    <div>
+      <h4>Links</h4>
+      <a href="Index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="collection.html">Collection</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Email: support@luxwatch.com</p>
+      <p>Instagram: @luxwatch</p>
+    </div>
+  </footer>
+
+  <!-- Floating Login Icon -->
+<a href="#" id="login-btn" class="floating-login">
+  <i class="ri-user-3-line"></i>
+</a>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
